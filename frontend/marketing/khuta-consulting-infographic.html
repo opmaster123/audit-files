@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>إنفوجراف خُطى للاستشارات والتدريب — بوابة الاستشارات المتكاملة</title>
+  <style>
+    @font-face {
+      font-family: "DubaiLocal";
+      src: local("Dubai Regular"), local("Dubai");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "DubaiLocal";
+      src: local("Dubai Medium");
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "DubaiLocal";
+      src: local("Dubai Bold");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "DubaiLocal";
+      src: local("Dubai Bold");
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    :root {
+      --navy-deep: #071e38;
+      --navy: #0b2a4a;
+      --navy-mid: #123e6b;
+      --gold-dark: #9c7420;
+      --gold: #c59a38;
+      --gold-light: #e4c167;
+      --gold-soft: #f9f2df;
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --ink: #0f1d30;
+      --muted: #4b5c73;
+      --line: #d9e2ef;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 1600px;
+      height: 1120px;
+      overflow: hidden;
+      background: var(--bg);
+      font-family: "DubaiLocal", "Dubai", "Cairo", "Segoe UI", Tahoma, sans-serif;
+      color: var(--ink);
+      direction: rtl;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .poster {
+      position: relative;
+      width: 1600px;
+      height: 1120px;
+      background:
+        radial-gradient(circle at 8% 12%, rgba(197, 154, 56, 0.10), transparent 34%),
+        radial-gradient(circle at 92% 85%, rgba(11, 42, 74, 0.08), transparent 36%),
+        linear-gradient(180deg, #f8fafd 0%, #eef3f9 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    /* ================= TOP DIAGONAL ROYAL HEADER ================= */
+    .hero-banner {
+      position: relative;
+      height: 138px;
+      width: 100%;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .hero-ribbon-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      padding: 0 116px 6px 116px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .hero-logo-box {
+      width: 82px;
+      height: 82px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 2.5px solid var(--gold-light);
+      box-shadow: 0 8px 22px rgba(7, 30, 56, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+      flex-shrink: 0;
+    }
+
+    .hero-logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .hero-title-wrap {
+      flex: 1;
+      text-align: center;
+      padding-bottom: 6px;
+    }
+
+    .hero-title-ar {
+      font-size: 40px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.18;
+      letter-spacing: -0.3px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.24);
+    }
+
+    .hero-title-ar span {
+      color: var(--gold-light);
+    }
+
+    .hero-title-en {
+      font-size: 20px;
+      font-weight: 500;
+      color: #e6eef7;
+      direction: ltr;
+      unicode-bidi: isolate;
+      letter-spacing: 0.9px;
+      margin-top: 2px;
+    }
+
+    .hero-emblem {
+      width: 82px;
+      height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* ================= SUBTITLE STRIP ================= */
+    .subtitle-strip {
+      text-align: center;
+      padding: 10px 40px 8px;
+      flex-shrink: 0;
+    }
+
+    .subtitle-ar {
+      font-size: 27px;
+      font-weight: 800;
+      color: var(--navy-deep);
+      line-height: 1.25;
+    }
+
+    .subtitle-en {
+      font-size: 16.5px;
+      font-weight: 500;
+      color: var(--navy-mid);
+      direction: ltr;
+      unicode-bidi: isolate;
+      letter-spacing: 0.35px;
+      margin-top: 2px;
+    }
+
+    /* ================= 4 TRACK CARDS GRID ================= */
+    .cards-section {
+      padding: 6px 42px 14px;
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .track-card {
+      position: relative;
+      background: var(--card);
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1.5px solid #dce4ef;
+      box-shadow: 0 14px 34px rgba(11, 42, 74, 0.11);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .track-card.theme-gold {
+      border-top: 4px solid var(--gold);
+    }
+
+    .track-card.theme-navy {
+      border-top: 4px solid var(--navy);
+    }
+
+    /* Top Photo + Wave */
+    .card-media {
+      position: relative;
+      height: 176px;
+      width: 100%;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: var(--navy-deep);
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .card-media-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(7, 30, 56, 0.14) 0%, rgba(7, 30, 56, 0.42) 100%);
+    }
+
+    .card-wave {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      height: 46px;
+      display: block;
+    }
+
+    /* Overlapping Medallion */
+    .medallion-wrap {
+      position: relative;
+      z-index: 4;
+      margin-top: -38px;
+      display: flex;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .medallion {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 4px solid #ffffff;
+      box-shadow: 0 8px 20px rgba(11, 42, 74, 0.22);
+    }
+
+    .theme-gold .medallion {
+      background: linear-gradient(145deg, #d8af4b 0%, #a57a21 100%);
+    }
+
+    .theme-navy .medallion {
+      background: linear-gradient(145deg, #174c80 0%, #071e38 100%);
+    }
+
+    /* Card Body */
+    .card-body {
+      padding: 8px 18px 12px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-heading {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .card-title-ar {
+      font-size: 20.5px;
+      font-weight: 800;
+      color: var(--navy-deep);
+      line-height: 1.28;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card-title-en {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #54667d;
+      direction: ltr;
+      unicode-bidi: isolate;
+      margin-top: 2px;
+      line-height: 1.3;
+    }
+
+    /* Pill Badge */
+    .card-pill-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .card-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-width: 210px;
+      padding: 6px 18px;
+      border-radius: 999px;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 700;
+      box-shadow: 0 5px 14px rgba(11, 42, 74, 0.16);
+    }
+
+    .theme-gold .card-pill {
+      background: linear-gradient(135deg, #c99d3b 0%, #a0761f 100%);
+    }
+
+    .theme-navy .card-pill {
+      background: linear-gradient(135deg, #134473 0%, #092442 100%);
+    }
+
+    /* Service List */
+    .service-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+      flex: 1;
+      padding: 0 2px;
+    }
+
+    .service-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.1px;
+      font-weight: 500;
+      color: #1c2c40;
+      line-height: 1.38;
+      padding: 6px 9px;
+      border-radius: 10px;
+      background: #f6f9fd;
+      border: 1px solid #e6edf6;
+    }
+
+    .card-callout {
+      margin-top: 8px;
+      padding: 9px 12px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #edf3fa 0%, #f6f9fd 100%);
+      border: 1px solid #c9d8eb;
+      text-align: center;
+      font-size: 12.2px;
+      font-weight: 700;
+      color: var(--navy-deep);
+      line-height: 1.45;
+    }
+
+    .card-callout span {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--muted);
+      direction: ltr;
+      unicode-bidi: isolate;
+      margin-top: 2px;
+    }
+
+    .theme-gold .service-item {
+      background: #fcfaf4;
+      border-color: #efe5cc;
+    }
+
+    .service-dot {
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 1px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .theme-gold .service-dot {
+      background: var(--gold);
+    }
+
+    .theme-navy .service-dot {
+      background: var(--navy);
+    }
+
+    /* Card Bottom 2-Column Metric Bar */
+    .card-metrics {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1.5px solid var(--line);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+    }
+
+    .metric-cell {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 2px 6px;
+    }
+
+    .metric-cell:first-child {
+      border-left: 1.5px solid var(--line);
+    }
+
+    .metric-icon {
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .metric-text {
+      text-align: right;
+      line-height: 1.2;
+    }
+
+    .metric-val {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--navy-deep);
+      display: block;
+    }
+
+    .metric-sub {
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--muted);
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: block;
+    }
+
+    /* ================= BOTTOM FOOTER BAR ================= */
+    .footer-bar {
+      position: relative;
+      height: 158px;
+      background: #ffffff;
+      border-top: 2px solid #d5dfec;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 -8px 26px rgba(11, 42, 74, 0.06);
+    }
+
+    .footer-wedge-wrap {
+      position: relative;
+      width: 248px;
+      height: 100%;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .footer-wedge-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .footer-wedge-content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      padding: 16px 26px 14px 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .wedge-title-ar {
+      font-size: 20px;
+      font-weight: 800;
+      margin-top: 6px;
+      line-height: 1.2;
+    }
+
+    .wedge-title-en {
+      font-size: 13px;
+      font-weight: 500;
+      color: #f6e7bd;
+      direction: ltr;
+      unicode-bidi: isolate;
+      margin-top: 2px;
+    }
+
+    .footer-audience-text {
+      width: 410px;
+      padding: 0 20px 0 18px;
+      flex-shrink: 0;
+      border-left: 1.5px solid var(--line);
+      height: 108px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .audience-ar {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy-deep);
+      line-height: 1.5;
+    }
+
+    .audience-en {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--muted);
+      direction: ltr;
+      text-align: right;
+      unicode-bidi: isolate;
+      line-height: 1.4;
+    }
+
+    .footer-pillars {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      height: 108px;
+      align-items: center;
+      padding: 0 14px;
+    }
+
+    .pillar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 12px;
+      height: 100%;
+      border-left: 1.5px solid var(--line);
+      gap: 4px;
+    }
+
+    .pillar-col:last-child {
+      border-left: none;
+    }
+
+    .pillar-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 2px;
+    }
+
+    .pillar-icon.gold {
+      background: #faf2dd;
+      border: 1.5px solid #e3c87b;
+    }
+
+    .pillar-icon.navy {
+      background: #edf3f9;
+      border: 1.5px solid #c5d6e9;
+    }
+
+    .pillar-icon.logo {
+      background: #ffffff;
+      border: 1.5px solid var(--gold);
+      padding: 4px;
+    }
+
+    .pillar-icon.logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .pillar-title-ar {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--navy-deep);
+      line-height: 1.22;
+    }
+
+    .pillar-title-en {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+      direction: ltr;
+      unicode-bidi: isolate;
+      line-height: 1.22;
+    }
+
+    /* Subtle bottom-most gold trim bar */
+    .bottom-trim {
+      height: 6px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--navy-deep) 0%, var(--navy) 32%, var(--gold) 50%, var(--navy) 68%, var(--navy-deep) 100%);
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="poster">
+    <!-- ==================== TOP DIAGONAL BANNER ==================== -->
+    <header class="hero-banner">
+      <svg class="hero-ribbon-bg" viewBox="0 0 1600 138" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#071d36" />
+            <stop offset="60%" stop-color="#0d3157" />
+            <stop offset="100%" stop-color="#092341" />
+          </linearGradient>
+          <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#9e741f" />
+            <stop offset="50%" stop-color="#e5c268" />
+            <stop offset="100%" stop-color="#b5892b" />
+          </linearGradient>
+        </defs>
+        <!-- Left & Right subtle paper triangles -->
+        <rect x="0" y="0" width="1600" height="138" fill="#f7f9fc" />
+        <!-- Outer gold diagonal swoosh -->
+        <polygon points="0,0 1600,0 1600,118 1480,138 110,138 0,32" fill="url(#goldGrad)" />
+        <!-- Thin white separator slash -->
+        <polygon points="0,0 1586,0 1564,138 118,138 18,0" fill="#ffffff" />
+        <!-- Main deep navy royal banner -->
+        <polygon points="48,0 1552,0 1506,126 94,126" fill="url(#navyGrad)" />
+        <!-- Decorative inner gold accent slashes -->
+        <polygon points="1548,0 1572,0 1528,126 1504,126" fill="url(#goldGrad)" />
+        <polygon points="70,126 96,126 48,0 22,0" fill="url(#goldGrad)" />
+        <!-- Subtle bottom gold hairline -->
+        <rect x="94" y="124" width="1414" height="4" fill="url(#goldGrad)" />
+      </svg>
+
+      <div class="hero-content">
+        <div class="hero-logo-box">
+          <img src="../public/logo-pic-nobg.png" alt="خُطى للاستشارات والتدريب" />
+        </div>
+
+        <div class="hero-title-wrap">
+          <h1 class="hero-title-ar">خُطى للاستشارات والتدريب — <span>بوابة الاستشارات المتكاملة</span></h1>
+          <div class="hero-title-en">Khuta Consulting &amp; Training — Integrated Advisory Portal</div>
+        </div>
+
+        <div class="hero-emblem" aria-hidden="true">
+          <svg width="66" height="66" viewBox="0 0 64 64" fill="none">
+            <rect x="6" y="10" width="52" height="46" rx="9" stroke="#e4c167" stroke-width="3.2" />
+            <line x1="6" y1="22" x2="58" y2="22" stroke="#e4c167" stroke-width="3" />
+            <line x1="18" y1="5" x2="18" y2="15" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" />
+            <line x1="46" y1="5" x2="46" y2="15" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M21 39l7 7 15-16" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== SUBTITLE STRIP ==================== -->
+    <section class="subtitle-strip">
+      <div class="subtitle-ar">منظومة استشارية وتقنية متكاملة لرفع الأرباح وضبط التشغيل وبناء الحوكمة</div>
+      <div class="subtitle-en">Integrated Advisory &amp; Technology Solutions to Grow Profits, Control Operations &amp; Build Governance</div>
+    </section>
+
+    <!-- ==================== 4 TRACK CARDS ==================== -->
+    <main class="cards-section">
+
+      <!-- CARD 1 (GOLD): المسار التشغيلي للمنشآت الصغيرة -->
+      <article class="track-card theme-gold">
+        <div class="card-media">
+          <img src="../public/images/sectors/services.webp" alt="المسار التشغيلي للمنشآت الصغيرة" />
+          <div class="card-media-overlay"></div>
+          <svg class="card-wave" viewBox="0 0 360 46" preserveAspectRatio="none">
+            <path d="M0,18 Q180,48 360,18 L360,46 L0,46 Z" fill="#c59a38" />
+            <path d="M0,26 Q180,54 360,26 L360,46 L0,46 Z" fill="#ffffff" />
+          </svg>
+        </div>
+        <div class="medallion-wrap">
+          <div class="medallion">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18" />
+              <path d="M7 15l4-4 3 3 5-6" />
+              <path d="M15 8h4v4" />
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-heading">
+            <h2 class="card-title-ar">المسار التشغيلي<br/>للمنشآت الصغيرة</h2>
+            <div class="card-title-en">SME Operations &amp; Growth Track</div>
+          </div>
+          <div class="card-pill-wrap">
+            <div class="card-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+              </svg>
+              <span>6 خدمات متكاملة</span>
+            </div>
+          </div>
+          <ul class="service-list">
+            <li class="service-item"><span class="service-dot">1</span><span>هيكلة التشغيل وضبط التكاليف وحماية الأرباح</span></li>
+            <li class="service-item"><span class="service-dot">2</span><span>إدارة السيولة وهندسة التسعير وهوامش الربح</span></li>
+            <li class="service-item"><span class="service-dot">3</span><span>تطوير المبيعات وقنوات النمو وتجربة العميل</span></li>
+            <li class="service-item"><span class="service-dot">4</span><span>الهيكل الوظيفي ومؤشرات الأداء ونظام الحوافز</span></li>
+            <li class="service-item"><span class="service-dot">5</span><span>الرقابة الداخلية اليومية وفصل الصلاحيات</span></li>
+            <li class="service-item"><span class="service-dot">6</span><span>تطوير نموذج العمل ودراسة جدوى التوسع</span></li>
+          </ul>
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <span class="metric-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9c7420" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </span>
+              <div class="metric-text">
+                <span class="metric-val">نمو وربحية</span>
+                <span class="metric-sub">3 Core Growth</span>
+              </div>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9c7420" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                </svg>
+              </span>
+              <div class="metric-text">
+                <span class="metric-val">تشغيل وضبط</span>
+                <span class="metric-sub">3 Ops &amp; Control</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2 (NAVY): المسار الرقابي والامتثالي -->
+      <article class="track-card theme-navy">
+        <div class="card-media">
+          <img src="../public/images/consulting/srv-06-internal-audit.webp" alt="المسار الرقابي والامتثالي" />
+          <div class="card-media-overlay"></div>
+          <svg class="card-wave" viewBox="0 0 360 46" preserveAspectRatio="none">
+            <path d="M0,18 Q180,48 360,18 L360,46 L0,46 Z" fill="#0b2a4a" />
+            <path d="M0,26 Q180,54 360,26 L360,46 L0,46 Z" fill="#ffffff" />
+          </svg>
+        </div>
+        <div class="medallion-wrap">
+          <div class="medallion">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-heading">
+            <h2 class="card-title-ar">المسار الرقابي<br/>والامتثالي</h2>
+            <div class="card-title-en">Audit, Compliance &amp; Integrity Track</div>
+          </div>
+          <div class="card-pill-wrap">
+            <div class="card-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <span>4 خدمات رقابية</span>
+            </div>
+          </div>
+          <ul class="service-list">
+            <li class="service-item"><span class="service-dot">1</span><span>تأسيس المراجعة الداخلية وتوكيد الجودة المؤسسية</span></li>
+            <li class="service-item"><span class="service-dot">2</span><span>تحليل الأسباب الجذرية ومتابعة إغلاق الملاحظات</span></li>
+            <li class="service-item"><span class="service-dot">3</span><span>برنامج الالتزام التنظيمي وفحص الفجوات والتراخيص</span></li>
+            <li class="service-item"><span class="service-dot">4</span><span>مكافحة الاحتيال وقنوات الإبلاغ السري والتحقيقات</span></li>
+          </ul>
+          <div class="card-callout">
+            خطوط دفاع متكاملة تحمي الأصول والسمعة
+            <span>Independent Assurance &amp; Regulatory Readiness</span>
+          </div>
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <span class="metric-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2a4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/>
+                </svg>
+              </span>
+              <div class="metric-text">
+                <span class="metric-val">معايير دولية</span>
+                <span class="metric-sub">IIA GIAS / COSO</span>
+              </div>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2a4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+              </span>
+              <div class="metric-text">
+                <span class="metric-val">حماية ونزاهة</span>
+                <span class="metric-sub">Zero Leakage</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 3 (NAVY): المسار الاستراتيجي والقيادي -->
+      <article class="track-card theme-navy">
+        <div class="card-media">
+          <img src="../public/images/consulting/srv-03-family-business.webp" alt="المسار الاستراتيجي والقيادي" />
+          <div class="card-media-overlay"></div>
+          <svg class="card-wave" viewBox="0 0 360 46" preserveAspectRatio="none">
+            <path d="M0,18 Q180,48 360,18 L360,46 L0,46 Z" fill="#0b2a4a" />
+            <path d="M0,26 Q180,54 360,26 L360,46 L0,46 Z" fill="#ffffff" />
+          </svg>
+        </div>
+        <div class="medallion-wrap">
+          <div class="medallion">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v18"/>
+              <path d="M5 7h14"/>
+              <path d="M7 7l-3 7h6L7 7z"/>
+              <path d="M17 7l-3 7h6l-3-7z"/>
+              <path d="M8 21h8"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-heading">
+            <h2 class="card-title-ar">المسار الاستراتيجي<br/>والقيادي</h2>
+            <div class="card-title-en">Strategic &amp; Board Governance Track</div>
+          </div>
+          <div class="card-pill-wrap">
+            <div class="card-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21h18M5 21V7l7-4 7 4v14"/>
+              </svg>
+              <span>6 خدمات قيادية</span>
+            </div>
+          </div>
+          <ul class="service-list">
+            <li class="service-item"><span class="service-dot">1</span><span>حوكمة مجالس الإدارة ولجانها ولوائح الصلاحيات</span></li>
+            <li class="service-item"><span class="service-dot">2</span><span>حوكمة الشركات العائلية وميثاق العائلة والتعاقب</span></li>
+            <li class="service-item"><span class="service-dot">3</span><span>إدارة المخاطر المؤسسية ومؤشرات الإنذار المبكر</span></li>
+            <li class="service-item"><span class="service-dot">4</span><span>استمرارية الأعمال وخطط التعافي وإدارة الأزمات</span></li>
+            <li class="service-item"><span class="service-dot">5</span><span>الفحص المالي والضريبي النافي للجهالة للصفقات</span></li>
+            <li class="service-item"><span class="service-dot">6</span><span>حوكمة الأوقاف والمنظمات غير الربحية (طمأنينة)</span></li>
+          </ul>
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <span class="metric-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2a4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                </svg>
+              </span>
+              <div class="metric-text">
+                <span class="metric-val">مجالس وملّاك</span>
+                <span class="metric-sub">Board &amp; Family</span>
+              </div>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2a4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+                </svg>
+              </span>
+              <div class="metric-text">
+                <span class="metric-val">استدامة ونمو</span>
+                <span class="metric-sub">Long-Term Value</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 4 (GOLD): المسار التقني والذكاء الاصطناعي -->
+      <article class="track-card theme-gold">
+        <div class="card-media">
+          <img src="../public/images/consulting/it-hero-showcase.jpg" alt="المسار التقني والذكاء الاصطناعي" />
+          <div class="card-media-overlay"></div>
+          <svg class="card-wave" viewBox="0 0 360 46" preserveAspectRatio="none">
+            <path d="M0,18 Q180,48 360,18 L360,46 L0,46 Z" fill="#c59a38" />
+            <path d="M0,26 Q180,54 360,26 L360,46 L0,46 Z" fill="#ffffff" />
+          </svg>
+        </div>
+        <div class="medallion-wrap">
+          <div class="medallion">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2"/>
+              <rect x="9" y="9" width="6" height="6"/>
+              <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-heading">
+            <h2 class="card-title-ar">المسار التقني<br/>والذكاء الاصطناعي</h2>
+            <div class="card-title-en">Technology, AI &amp; Digital Track</div>
+          </div>
+          <div class="card-pill-wrap">
+            <div class="card-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+              </svg>
+              <span>11 وحدة تقنية</span>
+            </div>
+          </div>
+          <ul class="service-list">
+            <li class="service-item"><span class="service-dot">✓</span><span>إطلاق المشاريع الرقمية ومنصات التجارة الإلكترونية</span></li>
+            <li class="service-item"><span class="service-dot">✓</span><span>وكلاء الذكاء الاصطناعي التطبيقي لدعم الأعمال</span></li>
+            <li class="service-item"><span class="service-dot">✓</span><span>تطوير البرمجيات والأنظمة الإدارية والمحاسبية</span></li>
+            <li class="service-item"><span class="service-dot">✓</span><span>أتمتة العمليات وربط الأنظمة وذكاء الأعمال</span></li>
+            <li class="service-item"><span class="service-dot">✓</span><span>البنية السحابية والأمن السيبراني وحماية البيانات</span></li>
+            <li class="service-item"><span class="service-dot">✓</span><span>الحوكمة الرقمية والدعم التقني المُدار المستمر</span></li>
+          </ul>
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <span class="metric-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9c7420" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+              </span>
+              <div class="metric-text">
+                <span class="metric-val">أتمتة وذكاء</span>
+                <span class="metric-sub">AI &amp; Automation</span>
+              </div>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9c7420" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </span>
+              <div class="metric-text">
+                <span class="metric-val">سحابة وأمن</span>
+                <span class="metric-sub">Cloud &amp; Cyber</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- ==================== BOTTOM FOOTER BAR ==================== -->
+    <footer class="footer-bar">
+      <!-- Right Anchor Wedge: Target Audience -->
+      <div class="footer-wedge-wrap">
+        <svg class="footer-wedge-svg" viewBox="0 0 248 158" preserveAspectRatio="none">
+          <polygon points="248,0 248,158 0,158 42,0" fill="#0b2a4a" />
+          <polygon points="42,0 60,0 18,158 0,158" fill="#c59a38" />
+          <polygon points="248,0 248,158 48,158 76,0" fill="#071e38" opacity="0.55" />
+          <polygon points="215,102 248,68 248,158 190,158" fill="#c59a38" opacity="0.92" />
+        </svg>
+        <div class="footer-wedge-content">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+          <div class="wedge-title-ar">الفئة المستهدفة</div>
+          <div class="wedge-title-en">Target Audience</div>
+        </div>
+      </div>
+
+      <!-- Audience Copy -->
+      <div class="footer-audience-text">
+        <p class="audience-ar">
+          المنشآت الصغيرة والمتوسطة، الشركات الخاصة والعائلية، المجموعات القابضة والشركات المدرجة، والأوقاف والقطاع غير الربحي.
+        </p>
+        <p class="audience-en" dir="ltr">
+          SMEs, Private &amp; Family Businesses, Holding Groups, Listed Companies, Endowments &amp; Non-Profit Organizations.
+        </p>
+      </div>
+
+      <!-- 4 Highlight Columns -->
+      <div class="footer-pillars">
+        <div class="pillar-col">
+          <div class="pillar-icon gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9c7420" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="5"/>
+              <path d="M8.5 13.5L7 22l5-2.5L17 22l-1.5-8.5"/>
+            </svg>
+          </div>
+          <div class="pillar-title-ar">27 خدمة ووحدة</div>
+          <div class="pillar-title-en">16 Advisory + 11 Tech</div>
+        </div>
+
+        <div class="pillar-col">
+          <div class="pillar-icon navy">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0b2a4a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <div class="pillar-title-ar"><span dir="ltr">+180</span> مخرجاً عملياً</div>
+          <div class="pillar-title-en">Practical Deliverables</div>
+        </div>
+
+        <div class="pillar-col">
+          <div class="pillar-icon gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9c7420" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <path d="M9 15l2 2 4-4"/>
+            </svg>
+          </div>
+          <div class="pillar-title-ar">تشخيص وتسعير شفاف</div>
+          <div class="pillar-title-en">Transparent Pricing</div>
+        </div>
+
+        <div class="pillar-col">
+          <div class="pillar-icon logo">
+            <img src="../public/logo-pic-nobg.png" alt="خُطى للاستشارات والتدريب" />
+          </div>
+          <div class="pillar-title-ar">خُطى للاستشارات والتدريب</div>
+          <div class="pillar-title-en">Khuta Consulting &amp; Training</div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="bottom-trim"></div>
+  </div>
+</body>
+</html>
