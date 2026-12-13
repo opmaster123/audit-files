@@ -1,0 +1,408 @@
+{
+  "timestamp": "2026-11-12T04:10:20.297Z",
+  "baseUrl": "http://localhost:8082",
+  "totalRoutes": 19,
+  "passedRoutes": 19,
+  "failedRoutes": 0,
+  "results": [
+    {
+      "route": "/",
+      "targetUrl": "http://localhost:8082/",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 1350,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map",
+      "targetUrl": "http://localhost:8082/map",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 1350,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?section=landing",
+      "targetUrl": "http://localhost:8082/map?section=landing",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 1350,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?section=services",
+      "targetUrl": "http://localhost:8082/map?section=services",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 3219,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=1&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=1&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 17078,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=2&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=2&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 14040,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=3&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=3&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 15417,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=4&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=4&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 26323,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=5&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=5&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 17372,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=6&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=6&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 16739,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=7&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=7&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 13929,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=8&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=8&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 16613,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=9&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=9&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 17339,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=10&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=10&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 16128,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=11&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=11&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 9323,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=12&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=12&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 9257,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=13&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=13&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 6632,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/map?level=14&sub=axes&section=journey",
+      "targetUrl": "http://localhost:8082/map?level=14&sub=axes&section=journey",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "خارطة المراجعة الداخلية الشاملة | Khutta Audit Map",
+        "bodyTextLength": 13171,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/reviews",
+      "targetUrl": "http://localhost:8082/reviews",
+      "success": true,
+      "navError": null,
+      "evaluation": {
+        "hasRoot": true,
+        "rootChildren": 3,
+        "title": "آراء المتدربين وتجاربهم مع المنصة | منصة المراجعة الداخلية",
+        "bodyTextLength": 5592,
+        "hasErrorBoundaryHeading": false
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.",
+        "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath."
+      ],
+      "pageErrors": [],
+      "unhandledRejections": [],
+      "failedRequests": []
+    }
+  ]
+}

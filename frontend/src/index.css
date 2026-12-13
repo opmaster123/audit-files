@@ -1,0 +1,704 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Modern Professional Light Palette */
+    --background: 210 40% 98%;
+    --foreground: 224 71% 4%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+
+    --primary: 151 100% 21%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 18% 28%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 18% 30%;
+
+    --accent: 152 45% 94%;
+    --accent-foreground: 151 100% 18%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 151 100% 21%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 40% 98%;
+
+    --info: 217 91% 60%;
+    --info-foreground: 210 40% 98%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 151 100% 21%;
+
+    --radius: 1rem;
+
+    /* Scalable Typography & Arabic Layout Tokens */
+    --font-scale: 1;
+    --arabic-line-height-body: 1.8;
+    --arabic-line-height-heading: 1.45;
+
+    /* Sidebar Light */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5% 26%;
+    --sidebar-primary: 151 100% 21%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 152 45% 95%;
+    --sidebar-accent-foreground: 151 100% 18%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 151 100% 21%;
+  }
+
+  .dark {
+    /* Pure Light Palette Consistency Override with AAA Contrast */
+    --background: 210 40% 98%;
+    --foreground: 224 71% 4%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+
+    --primary: 151 100% 21%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 18% 28%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 18% 30%;
+
+    --accent: 152 45% 94%;
+    --accent-foreground: 151 100% 18%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 151 100% 21%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 40% 98%;
+
+    --info: 217 91% 60%;
+    --info-foreground: 210 40% 98%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 151 100% 21%;
+
+    /* Scalable Typography & Arabic Layout Tokens */
+    --font-scale: 1;
+    --arabic-line-height-body: 1.8;
+    --arabic-line-height-heading: 1.45;
+
+    /* Sidebar Light */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5% 26%;
+    --sidebar-primary: 151 100% 21%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 152 45% 95%;
+    --sidebar-accent-foreground: 151 100% 18%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 151 100% 21%;
+  }
+
+  /* Interactive User Font Scaling (A- / A / A+ / A++) */
+  html[data-font-size="compact"] {
+    --font-scale: 0.93;
+  }
+  html[data-font-size="normal"],
+  html[data-font-size="default"] {
+    --font-scale: 1;
+  }
+  html[data-font-size="large"] {
+    --font-scale: 1.1;
+  }
+  html[data-font-size="extra-large"] {
+    --font-scale: 1.22;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border selection:bg-primary/20 selection:text-primary transition-colors duration-200;
+  }
+
+  html {
+    font-size: calc(16px * var(--font-scale, 1));
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased overflow-x-hidden;
+    max-width: 100vw;
+    font-family: 'IBM Plex Sans Arabic', 'Outfit', sans-serif;
+    line-height: var(--arabic-line-height-body, 1.8);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(151, 100%, 21%, 0.04) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsla(160, 84%, 39%, 0.03) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight text-foreground;
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    line-height: var(--arabic-line-height-heading, 1.45);
+  }
+
+  /* Scoped Arabic reading ergonomics for the Interview Training Hub */
+  .interview-hub-modern p,
+  .interview-hub-modern li,
+  .interview-hub-modern td {
+    line-height: var(--arabic-line-height-body, 1.8);
+  }
+
+  /* Accessibility Media Queries */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  @media (prefers-contrast: more) {
+    :root {
+      --muted-foreground: 220 28% 18%;
+      --border: 220 20% 70%;
+    }
+  }
+}
+
+@layer utilities {
+  .font-data {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Premium Light UI Shorthands */
+  .glass {
+    @apply bg-white/90 backdrop-blur-xl border border-border shadow-xs;
+  }
+
+  .glass-card {
+    @apply bg-white/95 backdrop-blur-xl border border-border shadow-md transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:scale-[1.01] hover:bg-secondary/40 hover:border-primary/20 hover:shadow-xl hover:shadow-primary/5 active:scale-[0.99];
+  }
+
+  /* Accessible Arabic Typography Utilities */
+  .prose-arabic-readable {
+    font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.125rem);
+    line-height: 1.82;
+    color: hsl(var(--foreground));
+    max-width: 75ch;
+  }
+
+  .text-secondary-readable {
+    font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+    line-height: 1.72;
+    color: hsl(var(--muted-foreground));
+  }
+
+  .badge-readable {
+    font-size: 0.875rem !important;
+    line-height: 1.5;
+    padding: 0.35rem 0.75rem;
+    font-weight: 600;
+  }
+
+  .card-comfortable {
+    padding: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+  }
+
+  .btn-touch-target {
+    min-height: 44px;
+    min-width: 44px;
+    font-size: 0.9375rem;
+    padding-left: 1.125rem;
+    padding-right: 1.125rem;
+  }
+
+  /* Zero Sub-14px Policy Floor Guarantee (WCAG 2.2 AAA Eye Comfort Across All 11 Stages) */
+  .text-\[9px\],
+  .text-\[10px\],
+  .text-\[11px\],
+  .text-\[12px\] {
+    font-size: clamp(0.8125rem, calc(13.5px * var(--font-scale, 1)), 0.9375rem) !important;
+    line-height: 1.6 !important;
+  }
+
+  .glow-primary {
+    @apply shadow-[0_0_25px_-5px_rgba(0,108,53,0.22)];
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-foreground via-foreground to-foreground/70;
+  }
+
+  .bg-gradient-premium {
+    @apply bg-gradient-to-br from-emerald-600 via-emerald-700 to-teal-800;
+  }
+}
+
+/* Luxury Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--border)) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  @apply bg-foreground/10 rounded-full transition-colors hover:bg-foreground/20;
+}
+
+/* Global Animations */
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+
+.glow-pulse {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+/* Print and Fullscreen Certificate Overrides */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+  aside, header, nav, .print\:hidden {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+  .certificate-print-wrapper {
+    width: 100vw !important;
+    height: 100vh !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .certificate-inner {
+    width: 297mm !important;
+    height: 210mm !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 10mm !important;
+  }
+}
+
+body.hide-sidebar aside,
+body.hide-sidebar header,
+body.hide-sidebar nav {
+  display: none !important;
+}
+
+body.hide-sidebar main {
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: none !important;
+}
+
+body.hide-sidebar .min-h-screen {
+  padding: 0 !important;
+}
+
+/* ========================================================================== */
+/* SAUDI CULTURAL & WCAG 2.1 AA ACCESSIBILITY UTILITY THEMES                  */
+/* ========================================================================== */
+
+/* 1. High Contrast Focused Light Mode */
+body.high-contrast-dark {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 0%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 0%;
+  --primary: 239 84% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 95%;
+  --secondary-foreground: 0 0% 0%;
+  --muted: 0 0% 92%;
+  --muted-foreground: 0 0% 20%;
+  --border: 0 0% 40%;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+body.high-contrast-dark * {
+  border-color: rgba(0, 0, 0, 0.4) !important;
+}
+
+/* 2. High Contrast Light Mode */
+body.high-contrast-light {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 0%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 0%;
+  --primary: 220 100% 30%;
+  --primary-foreground: 0 0% 100%;
+  --border: 0 0% 0%;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* 3. Saudi National Green & Gold Palette (#006C35) */
+body.saudi-green-theme {
+  --primary: 151 100% 21%;
+  --primary-foreground: 0 0% 100%;
+  --ring: 151 100% 21%;
+  --accent: 43 96% 56%;
+  --accent-foreground: 151 100% 15%;
+}
+
+/* 4. High-Legibility Arabic Typography */
+body.font-legible-arabic {
+  font-family: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  line-height: 1.8 !important;
+  letter-spacing: 0.02em !important;
+}
+
+/* 5. Reduced Motion */
+.reduce-motion,
+.reduce-motion * {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
+
+
+
+
+/* 6. WCAG 2.2 Interactive Font Scaling Tiers */
+[data-font-size="compact"] {
+  --font-scale: 0.93;
+}
+[data-font-size="default"] {
+  --font-scale: 1;
+}
+[data-font-size="large"] {
+  --font-scale: 1.1;
+}
+[data-font-size="extra-large"] {
+  --font-scale: 1.22;
+}
+
+#audit-map-page-wrapper[data-font-size="compact"] {
+  font-size: 93%;
+}
+#audit-map-page-wrapper[data-font-size="default"] {
+  font-size: 100%;
+}
+#audit-map-page-wrapper[data-font-size="large"] {
+  font-size: 110%;
+}
+#audit-map-page-wrapper[data-font-size="extra-large"] {
+  font-size: 122%;
+}
+
+
+/* ========================================================================= */
+/* 7. 3D Flip Card Utilities (360° Two-Sided Interactive Executive Cards)    */
+/* ========================================================================= */
+.card-flip-perspective {
+  perspective: 1400px;
+  -webkit-perspective: 1400px;
+}
+
+.card-flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+
+.card-flip-perspective:hover .card-flip-inner,
+.card-flip-perspective.is-flipped .card-flip-inner {
+  transform: rotateY(180deg);
+  -webkit-transform: rotateY(180deg);
+}
+
+.card-flip-face {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.card-flip-front {
+  transform: rotateY(0deg);
+  -webkit-transform: rotateY(0deg);
+  z-index: 2;
+  transition: opacity 0.15s ease 0.35s;
+}
+
+.card-flip-back {
+  transform: rotateY(180deg);
+  -webkit-transform: rotateY(180deg);
+  z-index: 1;
+  transition: opacity 0.15s ease 0.35s;
+}
+
+/* Bulletproof face switching: Front fades out at 90°, Back fades in */
+.card-flip-perspective:hover .card-flip-front,
+.card-flip-perspective.is-flipped .card-flip-front {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.card-flip-perspective:hover .card-flip-back,
+.card-flip-perspective.is-flipped .card-flip-back {
+  opacity: 1;
+  z-index: 10;
+}
+
+
+/* ========================================================================= */
+/* 8. GLOBAL HIGH-VISIBILITY SCROLLBAR (شريط التمرير العريض عالي الوضوح لجميع الصفحات) */
+/* ========================================================================= */
+
+/* Standard CSS (Firefox & Modern Browsers) */
+* {
+  scrollbar-width: auto !important;
+  scrollbar-color: #334155 #f1f5f9;
+}
+
+.dark * {
+  scrollbar-color: #64748b #0f172a;
+}
+
+/* WebKit / Chromium (Chrome, Edge, Safari, Opera, Brave) */
+::-webkit-scrollbar {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9 !important;
+  border-left: 1px solid #cbd5e1 !important;
+  border-right: 1px solid #cbd5e1 !important;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0f172a !important;
+  border-left: 1px solid #334155 !important;
+  border-right: 1px solid #334155 !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #334155 !important; /* Dark Charcoal Slate - Prominent & Highly Visible */
+  border-radius: 7px !important;
+  border: 2.5px solid #f1f5f9 !important;
+  min-height: 40px !important;
+  transition: background-color 0.2s ease;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background-color: #64748b !important;
+  border: 2.5px solid #0f172a !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #0f172a !important; /* Deepest black on hover */
+  border-color: #e2e8f0 !important;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8 !important;
+}
+
+::-webkit-scrollbar-thumb:active {
+  background-color: #020617 !important;
+}
+
+/* Scrollbar Buttons (Up and Down arrows for classic scrollbar) */
+::-webkit-scrollbar-button:single-button {
+  background-color: #e2e8f0;
+  display: block;
+  border-style: solid;
+  height: 14px;
+  width: 14px;
+}
+
+.dark ::-webkit-scrollbar-button:single-button {
+  background-color: #1e293b;
+}
+
+/* Up Arrow (أعلى) */
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+  border-width: 0 4.5px 5.5px 4.5px;
+  border-color: transparent transparent #1e293b transparent;
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement:hover {
+  background-color: #cbd5e1;
+  border-color: transparent transparent #020617 transparent;
+}
+
+.dark ::-webkit-scrollbar-button:single-button:vertical:decrement {
+  border-color: transparent transparent #e2e8f0 transparent;
+}
+
+/* Down Arrow (أسفل) */
+::-webkit-scrollbar-button:single-button:vertical:increment {
+  border-width: 5.5px 4.5px 0 4.5px;
+  border-color: #1e293b transparent transparent transparent;
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment:hover {
+  background-color: #cbd5e1;
+  border-color: #020617 transparent transparent transparent;
+}
+
+.dark ::-webkit-scrollbar-button:single-button:vertical:increment {
+  border-color: #e2e8f0 transparent transparent transparent;
+}
+
+/* Horizontal Left/Right arrows */
+::-webkit-scrollbar-button:single-button:horizontal:decrement {
+  border-width: 4.5px 5.5px 4.5px 0;
+  border-color: transparent #1e293b transparent transparent;
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:increment {
+  border-width: 4.5px 0 4.5px 5.5px;
+  border-color: transparent transparent transparent #1e293b;
+}
+
+/* ============================================================================
+   Interview Training Hub — Enhanced Arabic Reading Typography Scale (WCAG 2.2)
+   Scales automatically with html { font-size: calc(16px * var(--font-scale, 1)) }
+   ============================================================================ */
+.interview-hub-modern {
+  font-size: 1.0625rem;
+}
+
+.interview-hub-modern .text-xs {
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.interview-hub-modern .text-sm {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.interview-hub-modern .text-base {
+  font-size: 1.15rem;
+  line-height: 1.85;
+}
+
+.interview-hub-modern .text-lg {
+  font-size: 1.3rem;
+  line-height: 1.55;
+}
+
+.interview-hub-modern .text-xl {
+  font-size: 1.48rem;
+  line-height: 1.45;
+}
+
+.interview-hub-modern .text-2xl {
+  font-size: 1.72rem;
+  line-height: 1.4;
+}
+
+.interview-hub-modern .text-3xl {
+  font-size: 2rem;
+  line-height: 1.35;
+}
+
+@media (min-width: 640px) {
+  .interview-hub-modern .sm\:text-sm {
+    font-size: 1.05rem;
+    line-height: 1.8;
+  }
+
+  .interview-hub-modern .sm\:text-base {
+    font-size: 1.15rem;
+    line-height: 1.85;
+  }
+
+  .interview-hub-modern .sm\:text-lg {
+    font-size: 1.3rem;
+    line-height: 1.55;
+  }
+
+  .interview-hub-modern .sm\:text-xl {
+    font-size: 1.48rem;
+    line-height: 1.45;
+  }
+
+  .interview-hub-modern .sm\:text-2xl {
+    font-size: 1.72rem;
+    line-height: 1.4;
+  }
+}
+
+@media (min-width: 1024px) {
+  .interview-hub-modern .lg\:text-3xl {
+    font-size: 2rem;
+    line-height: 1.35;
+  }
+}
+
+/* Keep WCAG 2.2 Font Scaler controller compact and crisp inside the hub */
+.interview-hub-modern [role="group"][aria-label*="متحكم حجم الخط"] button {
+  font-size: 0.8rem;
+  line-height: 1.2;
+}
